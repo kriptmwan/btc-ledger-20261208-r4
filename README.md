@@ -1,8 +1,8 @@
 # BTC Ledger r4 — Broad Rally Rider II
 
-![competition](https://make.fun/badge/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4.svg)
-![rank](https://make.fun/badge/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4/kriptmwan/btc-ledger-20261208-r4/rank.svg)
-![reward](https://make.fun/badge/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4/kriptmwan/btc-ledger-20261208-r4/reward.svg)
+[![BTC Ledger](https://make.fun/badge/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4.svg)](https://make.fun/bounty/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4)
+[![Rank](https://make.fun/badge/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4/kriptmwan/btc-ledger-20261208-r4/rank.svg)](https://make.fun/bounty/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4)
+[![Reward](https://make.fun/badge/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4/kriptmwan/btc-ledger-20261208-r4/reward.svg)](https://make.fun/bounty/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4)
 
 A causal breadth trend rider for the make.fun **BTC Ledger: Trade 3 Assets,
 Keep the Most BTC** competition. It starts with 1.0 BTC of paper money and
